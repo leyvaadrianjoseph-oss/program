@@ -1,0 +1,16 @@
+C:\Users\CL2~PC29\source\repos\yeng\yeng\bin\Debug\net8.0-windows\yeng.exe
+C:\Users\CL2~PC29\source\repos\yeng\yeng\bin\Debug\net8.0-windows\yeng.deps.json
+C:\Users\CL2~PC29\source\repos\yeng\yeng\bin\Debug\net8.0-windows\yeng.runtimeconfig.json
+C:\Users\CL2~PC29\source\repos\yeng\yeng\bin\Debug\net8.0-windows\yeng.dll
+C:\Users\CL2~PC29\source\repos\yeng\yeng\bin\Debug\net8.0-windows\yeng.pdb
+C:\Users\CL2~PC29\source\repos\yeng\yeng\obj\Debug\net8.0-windows\yeng.Form1.resources
+C:\Users\CL2~PC29\source\repos\yeng\yeng\obj\Debug\net8.0-windows\yeng.csproj.GenerateResource.cache
+C:\Users\CL2~PC29\source\repos\yeng\yeng\obj\Debug\net8.0-windows\yeng.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CL2~PC29\source\repos\yeng\yeng\obj\Debug\net8.0-windows\yeng.AssemblyInfoInputs.cache
+C:\Users\CL2~PC29\source\repos\yeng\yeng\obj\Debug\net8.0-windows\yeng.AssemblyInfo.cs
+C:\Users\CL2~PC29\source\repos\yeng\yeng\obj\Debug\net8.0-windows\yeng.csproj.CoreCompileInputs.cache
+C:\Users\CL2~PC29\source\repos\yeng\yeng\obj\Debug\net8.0-windows\yeng.dll
+C:\Users\CL2~PC29\source\repos\yeng\yeng\obj\Debug\net8.0-windows\refint\yeng.dll
+C:\Users\CL2~PC29\source\repos\yeng\yeng\obj\Debug\net8.0-windows\yeng.pdb
+C:\Users\CL2~PC29\source\repos\yeng\yeng\obj\Debug\net8.0-windows\yeng.genruntimeconfig.cache
+C:\Users\CL2~PC29\source\repos\yeng\yeng\obj\Debug\net8.0-windows\ref\yeng.dll
